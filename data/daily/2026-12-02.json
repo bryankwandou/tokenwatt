@@ -1,60 +1,86 @@
 {
  "date": "2026-12-02",
- "total": 484924,
+ "total": 5295840,
  "tokens": {
-  "input": 2,
-  "output": 338,
-  "cacheWrite5m": 0,
-  "cacheWrite1h": 718,
-  "cacheRead": 483866,
+  "input": 32,
+  "output": 93753,
+  "cacheWrite5m": 584124,
+  "cacheWrite1h": 15320,
+  "cacheRead": 4602611,
   "reasoning": 0
  },
- "usd": 0.257573,
- "requests": 1,
+ "usd": 8.449266,
+ "requests": 20,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 2,
-    "output": 338,
-    "cacheWrite5m": 0,
-    "cacheWrite1h": 718,
-    "cacheRead": 483866,
+    "input": 32,
+    "output": 93753,
+    "cacheWrite5m": 584124,
+    "cacheWrite1h": 15320,
+    "cacheRead": 4602611,
     "reasoning": 0
    },
-   "usd": 0.257573,
-   "requests": 1,
+   "usd": 8.449266,
+   "requests": 20,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 2,
-      "output": 338,
-      "cacheWrite5m": 0,
-      "cacheWrite1h": 718,
-      "cacheRead": 483866,
+      "input": 32,
+      "output": 93753,
+      "cacheWrite5m": 584124,
+      "cacheWrite1h": 15320,
+      "cacheRead": 4602611,
       "reasoning": 0
      },
-     "usd": 0.257573,
-     "requests": 1,
-     "total": 484924
+     "usd": 8.449266,
+     "requests": 15,
+     "total": 5295840
+    },
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 5,
+     "total": 0
     }
    },
    "projects": {
     "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
      "tokens": {
-      "input": 2,
-      "output": 338,
-      "cacheWrite5m": 0,
-      "cacheWrite1h": 718,
-      "cacheRead": 483866,
+      "input": 18,
+      "output": 86637,
+      "cacheWrite5m": 584124,
+      "cacheWrite1h": 1285,
+      "cacheRead": 3868789,
       "reasoning": 0
      },
-     "usd": 0.257573,
-     "requests": 1,
-     "total": 484924
+     "usd": 7.764035,
+     "requests": 12,
+     "total": 4540853
+    },
+    "E//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/ringan": {
+     "tokens": {
+      "input": 14,
+      "output": 7116,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 14035,
+      "cacheRead": 733822,
+      "reasoning": 0
+     },
+     "usd": 0.685231,
+     "requests": 8,
+     "total": 754987
     }
    },
-   "total": 484924
+   "total": 5295840
   }
  },
- "generatedAt": "2026-12-01T16:01:27.908Z"
+ "generatedAt": "2026-12-02T05:13:44.807Z"
 }
