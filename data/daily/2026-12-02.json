@@ -1,42 +1,29 @@
 {
  "date": "2026-12-02",
- "total": 5295840,
+ "total": 98840362,
  "tokens": {
-  "input": 32,
-  "output": 93753,
-  "cacheWrite5m": 584124,
-  "cacheWrite1h": 15320,
-  "cacheRead": 4602611,
+  "input": 1246,
+  "output": 562645,
+  "cacheWrite5m": 2917469,
+  "cacheWrite1h": 646338,
+  "cacheRead": 94712664,
   "reasoning": 0
  },
- "usd": 8.449266,
- "requests": 20,
+ "usd": 64.554312,
+ "requests": 661,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 32,
-    "output": 93753,
-    "cacheWrite5m": 584124,
-    "cacheWrite1h": 15320,
-    "cacheRead": 4602611,
+    "input": 1246,
+    "output": 562645,
+    "cacheWrite5m": 2917469,
+    "cacheWrite1h": 646338,
+    "cacheRead": 94712664,
     "reasoning": 0
    },
-   "usd": 8.449266,
-   "requests": 20,
+   "usd": 64.554312,
+   "requests": 661,
    "models": {
-    "claude-opus-5-5": {
-     "tokens": {
-      "input": 32,
-      "output": 93753,
-      "cacheWrite5m": 584124,
-      "cacheWrite1h": 15320,
-      "cacheRead": 4602611,
-      "reasoning": 0
-     },
-     "usd": 8.449266,
-     "requests": 15,
-     "total": 5295840
-    },
     "<synthetic>": {
      "tokens": {
       "input": 0,
@@ -47,23 +34,88 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 5,
+     "requests": 44,
      "total": 0
+    },
+    "claude-haiku-5-5": {
+     "tokens": {
+      "input": 204,
+      "output": 135626,
+      "cacheWrite5m": 654138,
+      "cacheWrite1h": 0,
+      "cacheRead": 13687198,
+      "reasoning": 0
+     },
+     "usd": 2.864726,
+     "requests": 101,
+     "total": 14477166
+    },
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 576,
+      "output": 310247,
+      "cacheWrite5m": 1480886,
+      "cacheWrite1h": 646338,
+      "cacheRead": 46084134,
+      "reasoning": 0
+     },
+     "usd": 46.520039,
+     "requests": 286,
+     "total": 48522181
+    },
+    "claude-sonnet-5-5": {
+     "tokens": {
+      "input": 466,
+      "output": 116772,
+      "cacheWrite5m": 782445,
+      "cacheWrite1h": 0,
+      "cacheRead": 34941332,
+      "reasoning": 0
+     },
+     "usd": 15.169546,
+     "requests": 230,
+     "total": 35841015
     }
    },
    "projects": {
     "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
      "tokens": {
-      "input": 18,
-      "output": 86637,
-      "cacheWrite5m": 584124,
-      "cacheWrite1h": 1285,
-      "cacheRead": 3868789,
+      "input": 1232,
+      "output": 555529,
+      "cacheWrite5m": 2917469,
+      "cacheWrite1h": 632303,
+      "cacheRead": 93978842,
       "reasoning": 0
      },
-     "usd": 7.764035,
-     "requests": 12,
-     "total": 4540853
+     "usd": 63.869081,
+     "requests": 627,
+     "total": 98085375
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 11,
+     "total": 0
+    },
+    "C//Users/arche": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 15,
+     "total": 0
     },
     "E//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/ringan": {
      "tokens": {
@@ -79,8 +131,8 @@
      "total": 754987
     }
    },
-   "total": 5295840
+   "total": 98840362
   }
  },
- "generatedAt": "2026-12-02T05:13:44.807Z"
+ "generatedAt": "2026-12-02T12:00:06.778Z"
 }
