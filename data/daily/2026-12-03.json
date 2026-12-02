@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-03",
+ "total": 29843963,
+ "tokens": {
+  "input": 232,
+  "output": 129129,
+  "cacheWrite5m": 198721,
+  "cacheWrite1h": 114005,
+  "cacheRead": 29401876,
+  "reasoning": 0
+ },
+ "usd": 20.312379,
+ "requests": 115,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 232,
+    "output": 129129,
+    "cacheWrite5m": 198721,
+    "cacheWrite1h": 114005,
+    "cacheRead": 29401876,
+    "reasoning": 0
+   },
+   "usd": 20.312379,
+   "requests": 115,
+   "models": {
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 232,
+      "output": 129129,
+      "cacheWrite5m": 198721,
+      "cacheWrite1h": 114005,
+      "cacheRead": 29401876,
+      "reasoning": 0
+     },
+     "usd": 20.312379,
+     "requests": 110,
+     "total": 29843963
+    },
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 5,
+     "total": 0
+    }
+   },
+   "projects": {
+    "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
+     "tokens": {
+      "input": 232,
+      "output": 129129,
+      "cacheWrite5m": 198721,
+      "cacheWrite1h": 114005,
+      "cacheRead": 29401876,
+      "reasoning": 0
+     },
+     "usd": 20.312379,
+     "requests": 115,
+     "total": 29843963
+    }
+   },
+   "total": 29843963
+  }
+ },
+ "generatedAt": "2026-12-02T18:00:40.854Z"
+}
