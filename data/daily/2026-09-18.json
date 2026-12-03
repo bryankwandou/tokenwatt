@@ -54,16 +54,29 @@
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 244,
-      "output": 82131,
+      "input": 206,
+      "output": 74585,
       "cacheWrite5m": 0,
-      "cacheWrite1h": 161079,
-      "cacheRead": 15166117,
+      "cacheWrite1h": 115838,
+      "cacheRead": 14033826,
       "reasoning": 0
      },
-     "usd": 11.248343,
-     "requests": 113,
-     "total": 15409571
+     "usd": 10.040948,
+     "requests": 92,
+     "total": 14224455
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/Arbiter": {
+     "tokens": {
+      "input": 38,
+      "output": 7546,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 45241,
+      "cacheRead": 1132291,
+      "reasoning": 0
+     },
+     "usd": 1.207396,
+     "requests": 21,
+     "total": 1185116
     },
     "E//Download/near/legion/video": {
      "tokens": {
@@ -95,5 +108,5 @@
    "total": 18761864
   }
  },
- "generatedAt": "2026-12-03T08:00:10.008Z"
+ "generatedAt": "2026-12-03T15:04:52.500Z"
 }

@@ -1,41 +1,41 @@
 {
  "date": "2026-09-22",
- "total": 41007171,
+ "total": 53889465,
  "tokens": {
-  "input": 936,
-  "output": 156752,
-  "cacheWrite5m": 1202906,
-  "cacheWrite1h": 654366,
-  "cacheRead": 38992211,
+  "input": 1378,
+  "output": 209059,
+  "cacheWrite5m": 1206249,
+  "cacheWrite1h": 979620,
+  "cacheRead": 51493159,
   "reasoning": 0
  },
- "usd": 37.481408,
- "requests": 484,
+ "usd": 45.025835,
+ "requests": 579,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 936,
-    "output": 156752,
-    "cacheWrite5m": 1202906,
-    "cacheWrite1h": 654366,
-    "cacheRead": 38992211,
+    "input": 1378,
+    "output": 209059,
+    "cacheWrite5m": 1206249,
+    "cacheWrite1h": 979620,
+    "cacheRead": 51493159,
     "reasoning": 0
    },
-   "usd": 37.481408,
-   "requests": 484,
+   "usd": 45.025835,
+   "requests": 579,
    "models": {
     "claude-opus-5": {
      "tokens": {
-      "input": 936,
-      "output": 156752,
+      "input": 1048,
+      "output": 185045,
       "cacheWrite5m": 1202906,
-      "cacheWrite1h": 654366,
-      "cacheRead": 38992211,
+      "cacheWrite1h": 865823,
+      "cacheRead": 46791472,
       "reasoning": 0
      },
-     "usd": 37.481408,
-     "requests": 460,
-     "total": 41007171
+     "usd": 44.203493,
+     "requests": 513,
+     "total": 49046294
     },
     "<synthetic>": {
      "tokens": {
@@ -47,8 +47,21 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 24,
+     "requests": 25,
      "total": 0
+    },
+    "claude-haiku-4-5-20251001": {
+     "tokens": {
+      "input": 330,
+      "output": 24014,
+      "cacheWrite5m": 3343,
+      "cacheWrite1h": 113797,
+      "cacheRead": 4701687,
+      "reasoning": 0
+     },
+     "usd": 0.822341,
+     "requests": 41,
+     "total": 4843171
     }
    },
    "projects": {
@@ -67,20 +80,33 @@
     },
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 898,
-      "output": 144820,
-      "cacheWrite5m": 1202906,
-      "cacheWrite1h": 577935,
-      "cacheRead": 37341160,
+      "input": 1334,
+      "output": 196409,
+      "cacheWrite5m": 1206249,
+      "cacheWrite1h": 869492,
+      "cacheRead": 49699848,
       "reasoning": 0
      },
-     "usd": 35.593083,
-     "requests": 463,
-     "total": 39267719
+     "usd": 42.711429,
+     "requests": 553,
+     "total": 51973332
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/Arbiter": {
+     "tokens": {
+      "input": 6,
+      "output": 718,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 33697,
+      "cacheRead": 142260,
+      "reasoning": 0
+     },
+     "usd": 0.42608,
+     "requests": 5,
+     "total": 176681
     }
    },
-   "total": 41007171
+   "total": 53889465
   }
  },
- "generatedAt": "2026-12-03T08:00:10.027Z"
+ "generatedAt": "2026-12-03T15:04:52.877Z"
 }

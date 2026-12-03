@@ -80,16 +80,29 @@
     },
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 4040,
-      "output": 684554,
+      "input": 3898,
+      "output": 613501,
       "cacheWrite5m": 5122903,
-      "cacheWrite1h": 2003403,
-      "cacheRead": 162805720,
+      "cacheWrite1h": 1796727,
+      "cacheRead": 154457753,
       "reasoning": 0
      },
-     "usd": 143.625353,
-     "requests": 1478,
-     "total": 170620620
+     "usd": 135.607575,
+     "requests": 1411,
+     "total": 161994782
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/Arbiter": {
+     "tokens": {
+      "input": 142,
+      "output": 71053,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 206676,
+      "cacheRead": 8347967,
+      "reasoning": 0
+     },
+     "usd": 8.017778,
+     "requests": 67,
+     "total": 8625838
     },
     "C//Users/arche/AppData/Roaming/Claude/scratch/workspaces/d9c5359f/bb3a/46c2/a4f3/6e4d04e349dc/23061218/619c/45ef/a0c3/10313b31b9c5/scratch/2026/10/01/7ec1de": {
      "tokens": {
@@ -108,5 +121,5 @@
    "total": 181396531
   }
  },
- "generatedAt": "2026-12-03T08:00:10.052Z"
+ "generatedAt": "2026-12-03T15:04:53.819Z"
 }

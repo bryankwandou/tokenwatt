@@ -80,20 +80,33 @@
     },
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 3190,
-      "output": 654716,
+      "input": 3102,
+      "output": 601981,
       "cacheWrite5m": 4280131,
-      "cacheWrite1h": 1636917,
-      "cacheRead": 130872527,
+      "cacheWrite1h": 1508334,
+      "cacheRead": 126175286,
       "reasoning": 0
      },
-     "usd": 114.103518,
-     "requests": 1077,
-     "total": 137447481
+     "usd": 109.150253,
+     "requests": 1031,
+     "total": 132568834
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/Arbiter": {
+     "tokens": {
+      "input": 88,
+      "output": 52735,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 128583,
+      "cacheRead": 4697241,
+      "reasoning": 0
+     },
+     "usd": 4.953266,
+     "requests": 46,
+     "total": 4878647
     }
    },
    "total": 151627395
   }
  },
- "generatedAt": "2026-12-03T08:00:10.048Z"
+ "generatedAt": "2026-12-03T15:04:53.574Z"
 }

@@ -1,41 +1,41 @@
 {
  "date": "2026-10-03",
- "total": 239458869,
+ "total": 243114988,
  "tokens": {
-  "input": 2552,
-  "output": 662407,
+  "input": 2590,
+  "output": 681590,
   "cacheWrite5m": 8062249,
-  "cacheWrite1h": 3468730,
-  "cacheRead": 227262931,
+  "cacheWrite1h": 3664782,
+  "cacheRead": 230703777,
   "reasoning": 0
  },
- "usd": 200.987232,
- "requests": 1317,
+ "usd": 205.14794,
+ "requests": 1336,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 2552,
-    "output": 662407,
+    "input": 2590,
+    "output": 681590,
     "cacheWrite5m": 8062249,
-    "cacheWrite1h": 3468730,
-    "cacheRead": 227262931,
+    "cacheWrite1h": 3664782,
+    "cacheRead": 230703777,
     "reasoning": 0
    },
-   "usd": 200.987232,
-   "requests": 1317,
+   "usd": 205.14794,
+   "requests": 1336,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 1978,
-      "output": 609565,
+      "input": 2016,
+      "output": 628748,
       "cacheWrite5m": 5418323,
-      "cacheWrite1h": 3468730,
-      "cacheRead": 191492224,
+      "cacheWrite1h": 3664782,
+      "cacheRead": 194933070,
       "reasoning": 0
      },
-     "usd": 179.546946,
-     "requests": 979,
-     "total": 200990820
+     "usd": 183.707654,
+     "requests": 998,
+     "total": 204646939
     },
     "<synthetic>": {
      "tokens": {
@@ -67,20 +67,33 @@
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 2552,
-      "output": 662407,
+      "input": 2508,
+      "output": 652392,
       "cacheWrite5m": 8062249,
-      "cacheWrite1h": 3468730,
-      "cacheRead": 227262931,
+      "cacheWrite1h": 3513264,
+      "cacheRead": 224942875,
       "reasoning": 0
      },
-     "usd": 200.987232,
-     "requests": 1317,
-     "total": 239458869
+     "usd": 200.021949,
+     "requests": 1294,
+     "total": 237173288
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/Arbiter": {
+     "tokens": {
+      "input": 82,
+      "output": 29198,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 151518,
+      "cacheRead": 5760902,
+      "reasoning": 0
+     },
+     "usd": 5.125991,
+     "requests": 42,
+     "total": 5941700
     }
    },
-   "total": 239458869
+   "total": 243114988
   }
  },
- "generatedAt": "2026-12-03T08:00:10.060Z"
+ "generatedAt": "2026-12-03T15:04:53.978Z"
 }

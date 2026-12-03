@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T08:00:11.022Z",
+ "generatedAt": "2026-12-03T15:04:59.226Z",
  "host": "nayrbryanGaming",
  "days": [
   {
@@ -1142,7 +1142,7 @@
    "date": "2026-09-19",
    "total": 520477,
    "usd": 0.38467,
-   "requests": 6,
+   "requests": 7,
    "byProvider": {
     "claude-code": {
      "total": 520477,
@@ -1152,13 +1152,13 @@
   },
   {
    "date": "2026-09-20",
-   "total": 20056237,
-   "usd": 18.717987,
-   "requests": 217,
+   "total": 23834996,
+   "usd": 21.625858,
+   "requests": 259,
    "byProvider": {
     "claude-code": {
-     "total": 20056237,
-     "usd": 18.717987
+     "total": 23834996,
+     "usd": 21.625858
     }
    }
   },
@@ -1176,25 +1176,25 @@
   },
   {
    "date": "2026-09-22",
-   "total": 41007171,
-   "usd": 37.481408,
-   "requests": 484,
+   "total": 53889465,
+   "usd": 45.025835,
+   "requests": 579,
    "byProvider": {
     "claude-code": {
-     "total": 41007171,
-     "usd": 37.481408
+     "total": 53889465,
+     "usd": 45.025835
     }
    }
   },
   {
    "date": "2026-09-23",
-   "total": 112766749,
-   "usd": 101.572417,
-   "requests": 1289,
+   "total": 149262903,
+   "usd": 130.070662,
+   "requests": 1508,
    "byProvider": {
     "claude-code": {
-     "total": 112766749,
-     "usd": 101.572417
+     "total": 149262903,
+     "usd": 130.070662
     }
    }
   },
@@ -1202,7 +1202,7 @@
    "date": "2026-09-24",
    "total": 46218558,
    "usd": 39.921539,
-   "requests": 482,
+   "requests": 484,
    "byProvider": {
     "claude-code": {
      "total": 46218558,
@@ -1214,7 +1214,7 @@
    "date": "2026-09-25",
    "total": 30325882,
    "usd": 27.957001,
-   "requests": 282,
+   "requests": 284,
    "byProvider": {
     "claude-code": {
      "total": 30325882,
@@ -1224,13 +1224,13 @@
   },
   {
    "date": "2026-09-26",
-   "total": 79514883,
-   "usd": 66.403102,
-   "requests": 611,
+   "total": 93957562,
+   "usd": 76.837284,
+   "requests": 702,
    "byProvider": {
     "claude-code": {
-     "total": 79514883,
-     "usd": 66.403102
+     "total": 93957562,
+     "usd": 76.837284
     }
    }
   },
@@ -1248,13 +1248,13 @@
   },
   {
    "date": "2026-09-29",
-   "total": 90021607,
-   "usd": 60.622819,
-   "requests": 730,
+   "total": 100351075,
+   "usd": 68.410777,
+   "requests": 776,
    "byProvider": {
     "claude-code": {
-     "total": 90021607,
-     "usd": 60.622819
+     "total": 100351075,
+     "usd": 68.410777
     }
    }
   },
@@ -1286,7 +1286,7 @@
    "date": "2026-10-02",
    "total": 332909374,
    "usd": 237.234832,
-   "requests": 1557,
+   "requests": 1558,
    "byProvider": {
     "claude-code": {
      "total": 332909374,
@@ -1296,13 +1296,13 @@
   },
   {
    "date": "2026-10-03",
-   "total": 239458869,
-   "usd": 200.987232,
-   "requests": 1317,
+   "total": 243114988,
+   "usd": 205.14794,
+   "requests": 1336,
    "byProvider": {
     "claude-code": {
-     "total": 239458869,
-     "usd": 200.987232
+     "total": 243114988,
+     "usd": 205.14794
     }
    }
   },
@@ -1968,13 +1968,13 @@
   },
   {
    "date": "2026-12-03",
-   "total": 86743654,
-   "usd": 110.818488,
-   "requests": 396,
+   "total": 244357783,
+   "usd": 220.637041,
+   "requests": 1262,
    "byProvider": {
     "claude-code": {
-     "total": 86743654,
-     "usd": 110.818488
+     "total": 244357783,
+     "usd": 220.637041
     }
    }
   }

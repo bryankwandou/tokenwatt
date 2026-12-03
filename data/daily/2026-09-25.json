@@ -10,7 +10,7 @@
   "reasoning": 0
  },
  "usd": 27.957001,
- "requests": 282,
+ "requests": 284,
  "providers": {
   "claude-code": {
    "tokens": {
@@ -22,7 +22,7 @@
     "reasoning": 0
    },
    "usd": 27.957001,
-   "requests": 282,
+   "requests": 284,
    "models": {
     "<synthetic>": {
      "tokens": {
@@ -34,7 +34,7 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 11,
+     "requests": 13,
      "total": 0
     },
     "claude-opus-5-5": {
@@ -75,12 +75,12 @@
       "reasoning": 0
      },
      "usd": 27.957001,
-     "requests": 282,
+     "requests": 284,
      "total": 30325882
     }
    },
    "total": 30325882
   }
  },
- "generatedAt": "2026-12-03T08:00:10.036Z"
+ "generatedAt": "2026-12-03T15:04:53.240Z"
 }

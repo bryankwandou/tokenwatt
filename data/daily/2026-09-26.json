@@ -1,41 +1,41 @@
 {
  "date": "2026-09-26",
- "total": 79514883,
+ "total": 93957562,
  "tokens": {
-  "input": 1204,
-  "output": 468492,
+  "input": 1384,
+  "output": 525096,
   "cacheWrite5m": 1013767,
-  "cacheWrite1h": 982424,
-  "cacheRead": 77048996,
+  "cacheWrite1h": 1174554,
+  "cacheRead": 91242761,
   "reasoning": 0
  },
- "usd": 66.403102,
- "requests": 611,
+ "usd": 76.837284,
+ "requests": 702,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 1204,
-    "output": 468492,
+    "input": 1384,
+    "output": 525096,
     "cacheWrite5m": 1013767,
-    "cacheWrite1h": 982424,
-    "cacheRead": 77048996,
+    "cacheWrite1h": 1174554,
+    "cacheRead": 91242761,
     "reasoning": 0
    },
-   "usd": 66.403102,
-   "requests": 611,
+   "usd": 76.837284,
+   "requests": 702,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 1204,
-      "output": 468492,
+      "input": 1384,
+      "output": 525096,
       "cacheWrite5m": 1013767,
-      "cacheWrite1h": 982424,
-      "cacheRead": 77048996,
+      "cacheWrite1h": 1174554,
+      "cacheRead": 91242761,
       "reasoning": 0
      },
-     "usd": 66.403102,
-     "requests": 595,
-     "total": 79514883
+     "usd": 76.837284,
+     "requests": 685,
+     "total": 93957562
     },
     "<synthetic>": {
      "tokens": {
@@ -47,23 +47,23 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 16,
+     "requests": 17,
      "total": 0
     }
    },
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 1204,
-      "output": 468492,
+      "input": 1384,
+      "output": 525096,
       "cacheWrite5m": 1013767,
-      "cacheWrite1h": 982424,
-      "cacheRead": 77048996,
+      "cacheWrite1h": 1174554,
+      "cacheRead": 91242761,
       "reasoning": 0
      },
-     "usd": 66.403102,
-     "requests": 610,
-     "total": 79514883
+     "usd": 76.837284,
+     "requests": 701,
+     "total": 93957562
     },
     "C//Users/arche/AppData/Roaming/Claude/scratch/workspaces/d9c5359f/bb3a/46c2/a4f3/6e4d04e349dc/23061218/619c/45ef/a0c3/10313b31b9c5/scratch/2026/09/25/c90486": {
      "tokens": {
@@ -79,8 +79,8 @@
      "total": 0
     }
    },
-   "total": 79514883
+   "total": 93957562
   }
  },
- "generatedAt": "2026-12-03T08:00:10.038Z"
+ "generatedAt": "2026-12-03T15:04:53.254Z"
 }
