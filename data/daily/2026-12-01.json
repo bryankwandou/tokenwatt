@@ -37,19 +37,6 @@
      "requests": 512,
      "total": 115938885
     },
-    "claude-haiku-5-5": {
-     "tokens": {
-      "input": 380,
-      "output": 249782,
-      "cacheWrite5m": 1017929,
-      "cacheWrite1h": 0,
-      "cacheRead": 15546412,
-      "reasoning": 0
-     },
-     "usd": 4.076342,
-     "requests": 188,
-     "total": 16814503
-    },
     "<synthetic>": {
      "tokens": {
       "input": 0,
@@ -62,6 +49,19 @@
      "usd": 0,
      "requests": 75,
      "total": 0
+    },
+    "claude-haiku-5-5": {
+     "tokens": {
+      "input": 380,
+      "output": 249782,
+      "cacheWrite5m": 1017929,
+      "cacheWrite1h": 0,
+      "cacheRead": 15546412,
+      "reasoning": 0
+     },
+     "usd": 4.076342,
+     "requests": 188,
+     "total": 16814503
     }
    },
    "projects": {
@@ -121,5 +121,5 @@
    "total": 132753388
   }
  },
- "generatedAt": "2026-12-03T15:04:57.889Z"
+ "generatedAt": "2026-12-04T02:02:52.840Z"
 }

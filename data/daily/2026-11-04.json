@@ -24,19 +24,6 @@
    "usd": 188.617546,
    "requests": 912,
    "models": {
-    "claude-sonnet-5-5": {
-     "tokens": {
-      "input": 670,
-      "output": 552681,
-      "cacheWrite5m": 1615256,
-      "cacheWrite1h": 0,
-      "cacheRead": 29792394,
-      "reasoning": 0
-     },
-     "usd": 23.287153,
-     "requests": 335,
-     "total": 31961001
-    },
     "claude-opus-5-5": {
      "tokens": {
       "input": 1452,
@@ -62,6 +49,19 @@
      "usd": 0,
      "requests": 18,
      "total": 0
+    },
+    "claude-sonnet-5-5": {
+     "tokens": {
+      "input": 670,
+      "output": 552681,
+      "cacheWrite5m": 1615256,
+      "cacheWrite1h": 0,
+      "cacheRead": 29792394,
+      "reasoning": 0
+     },
+     "usd": 23.287153,
+     "requests": 335,
+     "total": 31961001
     },
     "claude-haiku-5-5": {
      "tokens": {
@@ -137,5 +137,5 @@
    "total": 54535475
   }
  },
- "generatedAt": "2026-12-03T15:04:56.257Z"
+ "generatedAt": "2026-12-04T02:02:52.535Z"
 }

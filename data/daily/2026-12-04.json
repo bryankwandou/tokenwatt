@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-04",
+ "total": 51691772,
+ "tokens": {
+  "input": 814,
+  "output": 354061,
+  "cacheWrite5m": 1089706,
+  "cacheWrite1h": 1010449,
+  "cacheRead": 49236742,
+  "reasoning": 0
+ },
+ "usd": 49.840094,
+ "requests": 444,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 814,
+    "output": 354061,
+    "cacheWrite5m": 1089706,
+    "cacheWrite1h": 1010449,
+    "cacheRead": 49236742,
+    "reasoning": 0
+   },
+   "usd": 49.840094,
+   "requests": 444,
+   "models": {
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 62,
+     "total": 0
+    },
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 792,
+      "output": 342243,
+      "cacheWrite5m": 986795,
+      "cacheWrite1h": 1010449,
+      "cacheRead": 48369125,
+      "reasoning": 0
+     },
+     "usd": 49.016556,
+     "requests": 371,
+     "total": 50709404
+    },
+    "claude-sonnet-5-5": {
+     "tokens": {
+      "input": 22,
+      "output": 11818,
+      "cacheWrite5m": 102911,
+      "cacheWrite1h": 0,
+      "cacheRead": 867617,
+      "reasoning": 0
+     },
+     "usd": 0.823537,
+     "requests": 11,
+     "total": 982368
+    }
+   },
+   "projects": {
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 814,
+      "output": 354061,
+      "cacheWrite5m": 1089706,
+      "cacheWrite1h": 1010449,
+      "cacheRead": 49236742,
+      "reasoning": 0
+     },
+     "usd": 49.840094,
+     "requests": 434,
+     "total": 51691772
+    },
+    "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 10,
+     "total": 0
+    }
+   },
+   "total": 51691772
+  }
+ },
+ "generatedAt": "2026-12-04T02:02:52.880Z"
+}

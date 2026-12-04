@@ -24,18 +24,18 @@
    "usd": 64.190598,
    "requests": 439,
    "models": {
-    "claude-sonnet-5-5": {
+    "claude-opus-5-5": {
      "tokens": {
-      "input": 472,
-      "output": 362779,
-      "cacheWrite5m": 1802324,
-      "cacheWrite1h": 0,
-      "cacheRead": 17756400,
+      "input": 66,
+      "output": 23659,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 291527,
+      "cacheRead": 2335059,
       "reasoning": 0
      },
-     "usd": 17.528736,
-     "requests": 234,
-     "total": 19921975
+     "usd": 4.674604,
+     "requests": 32,
+     "total": 2650311
     },
     "<synthetic>": {
      "tokens": {
@@ -50,6 +50,19 @@
      "requests": 44,
      "total": 0
     },
+    "claude-sonnet-5-5": {
+     "tokens": {
+      "input": 472,
+      "output": 362779,
+      "cacheWrite5m": 1802324,
+      "cacheWrite1h": 0,
+      "cacheRead": 17756400,
+      "reasoning": 0
+     },
+     "usd": 17.528736,
+     "requests": 234,
+     "total": 19921975
+    },
     "claude-fable-5-2": {
      "tokens": {
       "input": 250,
@@ -62,19 +75,6 @@
      "usd": 41.900906,
      "requests": 125,
      "total": 12542831
-    },
-    "claude-opus-5-5": {
-     "tokens": {
-      "input": 66,
-      "output": 23659,
-      "cacheWrite5m": 0,
-      "cacheWrite1h": 291527,
-      "cacheRead": 2335059,
-      "reasoning": 0
-     },
-     "usd": 4.674604,
-     "requests": 32,
-     "total": 2650311
     },
     "claude-haiku-5-5": {
      "tokens": {
@@ -121,5 +121,5 @@
    "total": 35190764
   }
  },
- "generatedAt": "2026-12-03T15:04:56.441Z"
+ "generatedAt": "2026-12-04T02:02:52.589Z"
 }

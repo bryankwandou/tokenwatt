@@ -24,19 +24,6 @@
    "usd": 64.316309,
    "requests": 447,
    "models": {
-    "claude-opus-5-5": {
-     "tokens": {
-      "input": 920,
-      "output": 532357,
-      "cacheWrite5m": 879440,
-      "cacheWrite1h": 504493,
-      "cacheRead": 80922708,
-      "reasoning": 0
-     },
-     "usd": 64.316309,
-     "requests": 421,
-     "total": 82839918
-    },
     "<synthetic>": {
      "tokens": {
       "input": 0,
@@ -49,6 +36,19 @@
      "usd": 0,
      "requests": 26,
      "total": 0
+    },
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 920,
+      "output": 532357,
+      "cacheWrite5m": 879440,
+      "cacheWrite1h": 504493,
+      "cacheRead": 80922708,
+      "reasoning": 0
+     },
+     "usd": 64.316309,
+     "requests": 421,
+     "total": 82839918
     }
    },
    "projects": {
@@ -108,5 +108,5 @@
    "total": 82839918
   }
  },
- "generatedAt": "2026-12-03T15:04:55.942Z"
+ "generatedAt": "2026-12-04T02:02:52.448Z"
 }
