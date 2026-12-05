@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:11:47.569Z",
+ "generatedAt": "2026-12-05T08:58:13.716Z",
  "host": "nayrbryanGaming",
  "days": [
   {
@@ -1992,13 +1992,13 @@
   },
   {
    "date": "2026-12-05",
-   "total": 86267434,
-   "usd": 68.032823,
-   "requests": 458,
+   "total": 195253007,
+   "usd": 143.704993,
+   "requests": 1169,
    "byProvider": {
     "claude-code": {
-     "total": 86267434,
-     "usd": 68.032823
+     "total": 195253007,
+     "usd": 143.704993
     }
    }
   }
