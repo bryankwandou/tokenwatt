@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-05",
+ "total": 86267434,
+ "tokens": {
+  "input": 908,
+  "output": 448674,
+  "cacheWrite5m": 25677,
+  "cacheWrite1h": 1467824,
+  "cacheRead": 84324351,
+  "reasoning": 0
+ },
+ "usd": 68.032823,
+ "requests": 458,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 908,
+    "output": 448674,
+    "cacheWrite5m": 25677,
+    "cacheWrite1h": 1467824,
+    "cacheRead": 84324351,
+    "reasoning": 0
+   },
+   "usd": 68.032823,
+   "requests": 458,
+   "models": {
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 8,
+     "total": 0
+    },
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 892,
+      "output": 441360,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 1463669,
+      "cacheRead": 83922758,
+      "reasoning": 0
+     },
+     "usd": 67.636529,
+     "requests": 442,
+     "total": 85828679
+    },
+    "claude-haiku-5-5": {
+     "tokens": {
+      "input": 10,
+      "output": 2615,
+      "cacheWrite5m": 25677,
+      "cacheWrite1h": 0,
+      "cacheRead": 21848,
+      "reasoning": 0
+     },
+     "usd": 0.047366,
+     "requests": 5,
+     "total": 50150
+    },
+    "claude-opus-4-8": {
+     "tokens": {
+      "input": 6,
+      "output": 4699,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 4155,
+      "cacheRead": 379745,
+      "reasoning": 0
+     },
+     "usd": 0.348928,
+     "requests": 3,
+     "total": 388605
+    }
+   },
+   "projects": {
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 908,
+      "output": 448674,
+      "cacheWrite5m": 25677,
+      "cacheWrite1h": 1467824,
+      "cacheRead": 84324351,
+      "reasoning": 0
+     },
+     "usd": 68.032823,
+     "requests": 458,
+     "total": 86267434
+    }
+   },
+   "total": 86267434
+  }
+ },
+ "generatedAt": "2026-12-05T02:11:46.839Z"
+}
