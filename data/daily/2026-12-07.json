@@ -1,41 +1,41 @@
 {
  "date": "2026-12-07",
- "total": 283196693,
+ "total": 337388468,
  "tokens": {
-  "input": 3126,
-  "output": 1319234,
-  "cacheWrite5m": 10524733,
-  "cacheWrite1h": 2089526,
-  "cacheRead": 269260074,
+  "input": 3816,
+  "output": 1589705,
+  "cacheWrite5m": 13744767,
+  "cacheWrite1h": 3112402,
+  "cacheRead": 318937778,
   "reasoning": 0
  },
- "usd": 163.902528,
- "requests": 1606,
+ "usd": 213.617537,
+ "requests": 1952,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 3126,
-    "output": 1319234,
-    "cacheWrite5m": 10524733,
-    "cacheWrite1h": 2089526,
-    "cacheRead": 269260074,
+    "input": 3816,
+    "output": 1589705,
+    "cacheWrite5m": 13744767,
+    "cacheWrite1h": 3112402,
+    "cacheRead": 318937778,
     "reasoning": 0
    },
-   "usd": 163.902528,
-   "requests": 1606,
+   "usd": 213.617537,
+   "requests": 1952,
    "models": {
     "claude-sonnet-5-5": {
      "tokens": {
-      "input": 1036,
-      "output": 471737,
-      "cacheWrite5m": 8052472,
+      "input": 1292,
+      "output": 587580,
+      "cacheWrite5m": 11272506,
       "cacheWrite1h": 0,
-      "cacheRead": 90969314,
+      "cacheRead": 106139381,
       "reasoning": 0
      },
-     "usd": 64.566727,
-     "requests": 518,
-     "total": 99494559
+     "usd": 82.931288,
+     "requests": 646,
+     "total": 118000759
     },
     "<synthetic>": {
      "tokens": {
@@ -47,7 +47,7 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 63,
+     "requests": 76,
      "total": 0
     },
     "claude-haiku-5-5": {
@@ -65,31 +65,31 @@
     },
     "claude-opus-5-5": {
      "tokens": {
-      "input": 1080,
-      "output": 463073,
+      "input": 1514,
+      "output": 617701,
       "cacheWrite5m": 0,
-      "cacheWrite1h": 2085571,
-      "cacheRead": 110118558,
+      "cacheWrite1h": 3108447,
+      "cacheRead": 144626195,
       "reasoning": 0
      },
-     "usd": 87.497214,
-     "requests": 528,
-     "total": 112668282
+     "usd": 118.847663,
+     "requests": 733,
+     "total": 148353857
     }
    },
    "projects": {
     "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
      "tokens": {
-      "input": 3124,
-      "output": 1319230,
-      "cacheWrite5m": 10524733,
-      "cacheWrite1h": 2085571,
-      "cacheRead": 269259425,
+      "input": 3814,
+      "output": 1589701,
+      "cacheWrite5m": 13744767,
+      "cacheWrite1h": 3108447,
+      "cacheRead": 318937129,
       "reasoning": 0
      },
-     "usd": 163.894531,
-     "requests": 1595,
-     "total": 283192083
+     "usd": 213.60954,
+     "requests": 1939,
+     "total": 337383858
     },
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
@@ -101,7 +101,7 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 10,
+     "requests": 12,
      "total": 0
     },
     "E//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP/feasiflow/ai": {
@@ -118,8 +118,8 @@
      "total": 4610
     }
    },
-   "total": 283196693
+   "total": 337388468
   }
  },
- "generatedAt": "2026-12-07T07:22:17.681Z"
+ "generatedAt": "2026-12-07T14:25:22.068Z"
 }
