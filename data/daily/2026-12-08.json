@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-08",
+ "total": 42548550,
+ "tokens": {
+  "input": 636,
+  "output": 367444,
+  "cacheWrite5m": 680564,
+  "cacheWrite1h": 350279,
+  "cacheRead": 41149627,
+  "reasoning": 0
+ },
+ "usd": 37.31754,
+ "requests": 310,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 636,
+    "output": 367444,
+    "cacheWrite5m": 680564,
+    "cacheWrite1h": 350279,
+    "cacheRead": 41149627,
+    "reasoning": 0
+   },
+   "usd": 37.31754,
+   "requests": 310,
+   "models": {
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 628,
+      "output": 363910,
+      "cacheWrite5m": 654982,
+      "cacheWrite1h": 350279,
+      "cacheRead": 41139010,
+      "reasoning": 0
+     },
+     "usd": 37.266822,
+     "requests": 291,
+     "total": 42508809
+    },
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 15,
+     "total": 0
+    },
+    "claude-haiku-5-5": {
+     "tokens": {
+      "input": 8,
+      "output": 3534,
+      "cacheWrite5m": 25582,
+      "cacheWrite1h": 0,
+      "cacheRead": 10617,
+      "reasoning": 0
+     },
+     "usd": 0.050717,
+     "requests": 4,
+     "total": 39741
+    }
+   },
+   "projects": {
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 636,
+      "output": 367444,
+      "cacheWrite5m": 680564,
+      "cacheWrite1h": 350279,
+      "cacheRead": 41149627,
+      "reasoning": 0
+     },
+     "usd": 37.31754,
+     "requests": 310,
+     "total": 42548550
+    }
+   },
+   "total": 42548550
+  }
+ },
+ "generatedAt": "2026-12-07T21:49:19.410Z"
+}
