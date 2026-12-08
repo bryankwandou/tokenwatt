@@ -1,41 +1,41 @@
 {
  "date": "2026-12-08",
- "total": 180759271,
+ "total": 268788496,
  "tokens": {
-  "input": 1266,
-  "output": 796268,
-  "cacheWrite5m": 680564,
-  "cacheWrite1h": 1192491,
-  "cacheRead": 178088682,
+  "input": 1918,
+  "output": 951797,
+  "cacheWrite5m": 691518,
+  "cacheWrite1h": 1671077,
+  "cacheRead": 265472186,
   "reasoning": 0
  },
- "usd": 124.932937,
- "requests": 615,
+ "usd": 177.302936,
+ "requests": 940,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 1266,
-    "output": 796268,
-    "cacheWrite5m": 680564,
-    "cacheWrite1h": 1192491,
-    "cacheRead": 178088682,
+    "input": 1918,
+    "output": 951797,
+    "cacheWrite5m": 691518,
+    "cacheWrite1h": 1671077,
+    "cacheRead": 265472186,
     "reasoning": 0
    },
-   "usd": 124.932937,
-   "requests": 615,
+   "usd": 177.302936,
+   "requests": 940,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 1258,
-      "output": 792734,
+      "input": 1906,
+      "output": 947705,
       "cacheWrite5m": 654982,
-      "cacheWrite1h": 1192491,
-      "cacheRead": 178078065,
+      "cacheWrite1h": 1671077,
+      "cacheRead": 265457532,
       "reasoning": 0
      },
-     "usd": 124.88222,
-     "requests": 593,
-     "total": 180719530
+     "usd": 177.235328,
+     "requests": 910,
+     "total": 268733202
     },
     "<synthetic>": {
      "tokens": {
@@ -47,40 +47,40 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 18,
+     "requests": 24,
      "total": 0
     },
     "claude-haiku-5-5": {
      "tokens": {
-      "input": 8,
-      "output": 3534,
-      "cacheWrite5m": 25582,
+      "input": 12,
+      "output": 4092,
+      "cacheWrite5m": 36536,
       "cacheWrite1h": 0,
-      "cacheRead": 10617,
+      "cacheRead": 14654,
       "reasoning": 0
      },
-     "usd": 0.050717,
-     "requests": 4,
-     "total": 39741
+     "usd": 0.067607,
+     "requests": 6,
+     "total": 55294
     }
    },
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 1266,
-      "output": 796268,
-      "cacheWrite5m": 680564,
-      "cacheWrite1h": 1192491,
-      "cacheRead": 178088682,
+      "input": 1918,
+      "output": 951797,
+      "cacheWrite5m": 691518,
+      "cacheWrite1h": 1671077,
+      "cacheRead": 265472186,
       "reasoning": 0
      },
-     "usd": 124.932937,
-     "requests": 615,
-     "total": 180759271
+     "usd": 177.302936,
+     "requests": 940,
+     "total": 268788496
     }
    },
-   "total": 180759271
+   "total": 268788496
   }
  },
- "generatedAt": "2026-12-08T09:00:14.936Z"
+ "generatedAt": "2026-12-08T16:00:33.624Z"
 }
