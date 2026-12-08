@@ -1,41 +1,41 @@
 {
  "date": "2026-12-08",
- "total": 42548550,
+ "total": 180759271,
  "tokens": {
-  "input": 636,
-  "output": 367444,
+  "input": 1266,
+  "output": 796268,
   "cacheWrite5m": 680564,
-  "cacheWrite1h": 350279,
-  "cacheRead": 41149627,
+  "cacheWrite1h": 1192491,
+  "cacheRead": 178088682,
   "reasoning": 0
  },
- "usd": 37.31754,
- "requests": 310,
+ "usd": 124.932937,
+ "requests": 615,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 636,
-    "output": 367444,
+    "input": 1266,
+    "output": 796268,
     "cacheWrite5m": 680564,
-    "cacheWrite1h": 350279,
-    "cacheRead": 41149627,
+    "cacheWrite1h": 1192491,
+    "cacheRead": 178088682,
     "reasoning": 0
    },
-   "usd": 37.31754,
-   "requests": 310,
+   "usd": 124.932937,
+   "requests": 615,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 628,
-      "output": 363910,
+      "input": 1258,
+      "output": 792734,
       "cacheWrite5m": 654982,
-      "cacheWrite1h": 350279,
-      "cacheRead": 41139010,
+      "cacheWrite1h": 1192491,
+      "cacheRead": 178078065,
       "reasoning": 0
      },
-     "usd": 37.266822,
-     "requests": 291,
-     "total": 42508809
+     "usd": 124.88222,
+     "requests": 593,
+     "total": 180719530
     },
     "<synthetic>": {
      "tokens": {
@@ -47,7 +47,7 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 15,
+     "requests": 18,
      "total": 0
     },
     "claude-haiku-5-5": {
@@ -67,20 +67,20 @@
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 636,
-      "output": 367444,
+      "input": 1266,
+      "output": 796268,
       "cacheWrite5m": 680564,
-      "cacheWrite1h": 350279,
-      "cacheRead": 41149627,
+      "cacheWrite1h": 1192491,
+      "cacheRead": 178088682,
       "reasoning": 0
      },
-     "usd": 37.31754,
-     "requests": 310,
-     "total": 42548550
+     "usd": 124.932937,
+     "requests": 615,
+     "total": 180759271
     }
    },
-   "total": 42548550
+   "total": 180759271
   }
  },
- "generatedAt": "2026-12-07T21:49:19.410Z"
+ "generatedAt": "2026-12-08T09:00:14.936Z"
 }
