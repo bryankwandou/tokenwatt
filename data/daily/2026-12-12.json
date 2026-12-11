@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "total": 84267654,
+ "tokens": {
+  "input": 802,
+  "output": 503577,
+  "cacheWrite5m": 0,
+  "cacheWrite1h": 1401124,
+  "cacheRead": 82362151,
+  "reasoning": 0
+ },
+ "usd": 67.785751,
+ "requests": 395,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 802,
+    "output": 503577,
+    "cacheWrite5m": 0,
+    "cacheWrite1h": 1401124,
+    "cacheRead": 82362151,
+    "reasoning": 0
+   },
+   "usd": 67.785751,
+   "requests": 395,
+   "models": {
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 802,
+      "output": 503577,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 1401124,
+      "cacheRead": 82362151,
+      "reasoning": 0
+     },
+     "usd": 67.785751,
+     "requests": 388,
+     "total": 84267654
+    },
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 7,
+     "total": 0
+    }
+   },
+   "projects": {
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 802,
+      "output": 503577,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 1401124,
+      "cacheRead": 82362151,
+      "reasoning": 0
+     },
+     "usd": 67.785751,
+     "requests": 395,
+     "total": 84267654
+    }
+   },
+   "total": 84267654
+  }
+ },
+ "generatedAt": "2026-12-11T20:00:21.387Z"
+}
