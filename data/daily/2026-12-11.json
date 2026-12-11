@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-11",
+ "total": 75609935,
+ "tokens": {
+  "input": 834,
+  "output": 620952,
+  "cacheWrite5m": 33265,
+  "cacheWrite1h": 1216692,
+  "cacheRead": 73738192,
+  "reasoning": 0
+ },
+ "usd": 64.52405,
+ "requests": 453,
+ "providers": {
+  "claude-code": {
+   "tokens": {
+    "input": 834,
+    "output": 620952,
+    "cacheWrite5m": 33265,
+    "cacheWrite1h": 1216692,
+    "cacheRead": 73738192,
+    "reasoning": 0
+   },
+   "usd": 64.52405,
+   "requests": 453,
+   "models": {
+    "<synthetic>": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 44,
+     "total": 0
+    },
+    "claude-opus-5-5": {
+     "tokens": {
+      "input": 826,
+      "output": 617318,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 1216692,
+      "cacheRead": 73716179,
+      "reasoning": 0
+     },
+     "usd": 64.462089,
+     "requests": 405,
+     "total": 75551015
+    },
+    "claude-haiku-5-5": {
+     "tokens": {
+      "input": 8,
+      "output": 3634,
+      "cacheWrite5m": 33265,
+      "cacheWrite1h": 0,
+      "cacheRead": 22013,
+      "reasoning": 0
+     },
+     "usd": 0.061961,
+     "requests": 4,
+     "total": 58920
+    }
+   },
+   "projects": {
+    "C//Users/arche": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 15,
+     "total": 0
+    },
+    "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
+     "tokens": {
+      "input": 834,
+      "output": 620952,
+      "cacheWrite5m": 33265,
+      "cacheWrite1h": 1216692,
+      "cacheRead": 73738192,
+      "reasoning": 0
+     },
+     "usd": 64.52405,
+     "requests": 436,
+     "total": 75609935
+    },
+    "e//TUGAS/KULIAH/ANTIGRAVITY/SKRIPSI/JUDUL/AGENTIC/STARTUP": {
+     "tokens": {
+      "input": 0,
+      "output": 0,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 0,
+      "cacheRead": 0,
+      "reasoning": 0
+     },
+     "usd": 0,
+     "requests": 2,
+     "total": 0
+    }
+   },
+   "total": 75609935
+  }
+ },
+ "generatedAt": "2026-12-11T14:00:16.847Z"
+}
