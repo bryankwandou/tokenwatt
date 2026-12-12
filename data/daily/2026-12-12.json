@@ -1,41 +1,41 @@
 {
  "date": "2026-12-12",
- "total": 84267654,
+ "total": 171593870,
  "tokens": {
-  "input": 802,
-  "output": 503577,
+  "input": 1788,
+  "output": 984936,
   "cacheWrite5m": 0,
-  "cacheWrite1h": 1401124,
-  "cacheRead": 82362151,
+  "cacheWrite1h": 2680519,
+  "cacheRead": 167926627,
   "reasoning": 0
  },
- "usd": 67.785751,
- "requests": 395,
+ "usd": 135.400844,
+ "requests": 909,
  "providers": {
   "claude-code": {
    "tokens": {
-    "input": 802,
-    "output": 503577,
+    "input": 1788,
+    "output": 984936,
     "cacheWrite5m": 0,
-    "cacheWrite1h": 1401124,
-    "cacheRead": 82362151,
+    "cacheWrite1h": 2680519,
+    "cacheRead": 167926627,
     "reasoning": 0
    },
-   "usd": 67.785751,
-   "requests": 395,
+   "usd": 135.400844,
+   "requests": 909,
    "models": {
     "claude-opus-5-5": {
      "tokens": {
-      "input": 802,
-      "output": 503577,
+      "input": 1788,
+      "output": 984936,
       "cacheWrite5m": 0,
-      "cacheWrite1h": 1401124,
-      "cacheRead": 82362151,
+      "cacheWrite1h": 2680519,
+      "cacheRead": 167926627,
       "reasoning": 0
      },
-     "usd": 67.785751,
-     "requests": 388,
-     "total": 84267654
+     "usd": 135.400844,
+     "requests": 870,
+     "total": 171593870
     },
     "<synthetic>": {
      "tokens": {
@@ -47,27 +47,27 @@
       "reasoning": 0
      },
      "usd": 0,
-     "requests": 7,
+     "requests": 39,
      "total": 0
     }
    },
    "projects": {
     "e//000VSCODE/PROJECT/MULAI/DARI/DESEMBER/2025/AlterCast": {
      "tokens": {
-      "input": 802,
-      "output": 503577,
+      "input": 1788,
+      "output": 984936,
       "cacheWrite5m": 0,
-      "cacheWrite1h": 1401124,
-      "cacheRead": 82362151,
+      "cacheWrite1h": 2680519,
+      "cacheRead": 167926627,
       "reasoning": 0
      },
-     "usd": 67.785751,
-     "requests": 395,
-     "total": 84267654
+     "usd": 135.400844,
+     "requests": 909,
+     "total": 171593870
     }
    },
-   "total": 84267654
+   "total": 171593870
   }
  },
- "generatedAt": "2026-12-12T02:00:30.658Z"
+ "generatedAt": "2026-12-12T08:56:48.217Z"
 }
